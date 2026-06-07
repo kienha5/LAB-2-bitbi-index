@@ -9,8 +9,6 @@
 #   - index_bittablefi:      Algorithm 2 — main mining algorithm (hybrid BFS+DFS)
 #   - depth_first!:          Procedure Depth_First — DFS extension of itemsets
 
-using DataStructures: Accumulator
-
 include(joinpath(@__DIR__, "..", "structures.jl"))
 
 # ─────────────────────────────────────────────────────────────────────────────
